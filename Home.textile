@@ -1,4 +1,5 @@
 h1. the future
+
 h2. planned features
 
  * Better file browser (using jstree, see the jstree-simple branch)
