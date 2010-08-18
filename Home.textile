@@ -1,1 +1,12 @@
-Welcome to the django-filer wiki!
+h1. the future
+h2. planned features
+
+ * Better file browser (using jstree, see the jstree-simple branch)
+ * Permissions based file serving (private files, users need to be logged in / have permissions to download files) -> X-SENDFILE headers
+ * Detailed views that list all models where a specific file is used
+ * Non-Admin widgets for Endusers
+ * Video filetype
+ * PDF filetype
+
+h2. "sometime" features
+ * Better Image support (cropping, resizing UI in admin)
