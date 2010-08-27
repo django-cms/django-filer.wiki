@@ -2,5 +2,8 @@ django-filer (the master branch) requires django 1.2
 sclaughl has a "compatibility branch for django 1.1.1":http://github.com/sclaughl/django-filer/tree/django-1.1.1
 
 
+ * [[Installation]]
+ * [[Configuration]]
+ * [[Usage]]
  * [[Future Plans]]
  * [[interesting 3rd party apps]]
