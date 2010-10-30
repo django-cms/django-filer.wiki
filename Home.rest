@@ -8,7 +8,7 @@ sclaughl has a [[compatibility branch for django 1.1.1|http://github.com/sclaugh
 There are currently two active release branches
 --------------------------------------------------------------------
  * 0.8.* the current version that uses easy-thumbnails.
- * 0.7.* the legacy version that uses sorl.thumbnail. It lives in the 0.7 support branch
+ * 0.7.* the legacy version that uses sorl.thumbnail. It lives in the [[0.7 support branch|http://github.com/stefanfoulis/django-filer/tree/support/0.7.x]]
 
 Other Information
 -------------------------
