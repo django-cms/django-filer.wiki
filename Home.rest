@@ -1,11 +1,13 @@
 django-filer (the master branch) requires django 1.2
 sclaughl has a "compatibility branch for django 1.1.1":http://github.com/sclaughl/django-filer/tree/django-1.1.1
 
-There are currently two active releases:
+There are currently two active releases
+--------------------------------------------------------
  * 0.8.* the current version that uses easy-thumbnails.
  * 0.7.* the last version that uses sorl.thumbnail. It lives in the 0.7 support branch
 
-
+Other Information
+-------------------------
  * [[Installation]]
  * [[Configuration]]
  * [[Usage]]
