@@ -33,4 +33,4 @@ Other Information
 * [[Configuration]]
 * [[Usage]]
 * [[Future Plans]]
-* [[interesting 3rd party apps]]
+* [[interesting 3rd party apps and snippets]]
