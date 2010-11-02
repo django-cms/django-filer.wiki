@@ -1,0 +1,3 @@
+* X-SENDFILE headers: http://www.allbuttonspressed.com/projects/django-filetransfers
+* sorl.thumbnail replacement and multiple file backends: http://github.com/SmileyChris/easy-thumbnails
+* http://djangosnippets.org/snippets/382/ - duplicate model object merging script
