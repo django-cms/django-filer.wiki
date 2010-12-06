@@ -5,3 +5,4 @@
   * http://djangosnippets.org/snippets/382/ - duplicate model object merging script
   * http://www.jacobian.org/writing/concrete-inheritance/
   * https://github.com/bconstantin/django_polymorphic
+  * http://jeffelmore.org/2010/11/11/automatic-downcasting-of-inherited-models-in-django/
