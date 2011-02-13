@@ -13,9 +13,6 @@ sclaughl has a [[compatibility branch for django 1.1.1|http://github.com/sclaugh
 Other Information
 -------------------------
 * [[Todo]]
-* [[Installation]]
-* [[Configuration]]
-* [[Usage]]
 * [[Contributing]]
 * [[Future Plans]]
 * [[interesting 3rd party apps and snippets]]
