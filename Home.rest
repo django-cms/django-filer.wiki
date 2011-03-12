@@ -1,7 +1,6 @@
-
-============
-django-filer
-============
+========
+Versions
+========
 
 Development Version
 ===================
@@ -49,7 +48,7 @@ Dependencies
 
 
 
-
+=================
 Other Information
 =================
 
