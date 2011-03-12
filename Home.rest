@@ -5,14 +5,14 @@ django-filer
 Development Version
 ===================
 
-`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Source <https://github.com/stefanfoulis/django-filer>`__
+`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__
 
 Dependencies
 ------------
 
-* `Django`_ >= 1.2
-* `easy_thumbnails`_ (requires the `easy_thumbnails simpler-get_thumbnail branch <https://github.com/SmileyChris/easy-thumbnails/tree/simpler-get_thumbnail>`_ until the next release of `easy_thumbnails`_)
-* `PIL`_
+* `Django`_ 1.2 or greater
+* `easy_thumbnails`_ requires the `easy_thumbnails simpler-get_thumbnail branch <https://github.com/SmileyChris/easy-thumbnails/tree/simpler-get_thumbnail>`_ until the next release of `easy_thumbnails`_
+* `PIL`_ 1.1.7 (probably also works with older versions)
 
 Current Release (0.8.2)
 =======================
@@ -22,9 +22,9 @@ Current Release (0.8.2)
 Dependencies
 ------------
 
-* `Django`_ >= 1.2
+* `Django`_ 1.2 or greater
 * `easy_thumbnails`_ >= 1.0-alpha-13
-* `PIL`_
+* `PIL`_ 1.1.7 (probably also works with older versions)
 
 .. IMPORTANT::
    `0.8` and higher depends on `easy_thumbnails`
@@ -32,14 +32,14 @@ Dependencies
 Legacy Release (0.7.1)
 ======================
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ `Source <http://github.com/stefanfoulis/django-filer/tree/support/0.7.x>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ `Sourcecode <http://github.com/stefanfoulis/django-filer/tree/support/0.7.x>`__
 
 Dependencies
 ------------
 
-* `Django`_ >= 1.2 (sclaughl has a `compatibility branch for django 1.1.1 <http://github.com/sclaughl/django-filer/tree/django-1.1.1>`__ )
+* `Django`_ 1.2 or greater (sclaughl has a `compatibility branch for django 1.1.1 <http://github.com/sclaughl/django-filer/tree/django-1.1.1>`__ )
 * `sorl.thumbnail`_
-* `PIL`_
+* `PIL`_  1.1.7 (probably also works with older versions)
 
 .. note:: bugfixes only
    
