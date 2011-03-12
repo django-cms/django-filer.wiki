@@ -1,6 +1,6 @@
-========
-Versions
-========
+============
+django-filer
+============
 
 Development Version
 ===================
@@ -46,9 +46,6 @@ Dependencies
    * this branch will not be developed further (bugfixes only)
    * no changes that alter the database structure (to keep the South upgrade path intact)
 
-
-
-=================
 Other Information
 =================
 
