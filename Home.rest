@@ -32,7 +32,7 @@ Dependencies
 Legacy Release (0.7.1)
 ======================
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ `Sourcecode <http://github.com/stefanfoulis/django-filer/tree/support/0.7.x>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ | `Sourcecode <http://github.com/stefanfoulis/django-filer/tree/support/0.7.x>`__
 
 Dependencies
 ------------
