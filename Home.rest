@@ -5,7 +5,9 @@ django-filer
 Development Version
 ===================
 
-`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__
+`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=1&state=open>`__
+
+
 
 Dependencies
 ------------
