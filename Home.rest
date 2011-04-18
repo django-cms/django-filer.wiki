@@ -25,7 +25,7 @@ Dependencies
 ------------
 
 * `Django`_ 1.2 or greater
-* `easy_thumbnails`_ >= 1.0-alpha-13 < 1.0-alpha-17
+* `easy_thumbnails`_ >= 1.0-alpha-13 **< 1.0-alpha-17**
 * `PIL`_ 1.1.7 (probably also works with older versions)
 
 .. IMPORTANT::
