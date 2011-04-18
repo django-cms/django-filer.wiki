@@ -13,7 +13,7 @@ Dependencies
 ------------
 
 * `Django`_ 1.2 or greater
-* `easy_thumbnails`_ requires the `easy_thumbnails simpler-get_thumbnail branch <https://github.com/SmileyChris/easy-thumbnails/tree/simpler-get_thumbnail>`_ until the next release of `easy_thumbnails`_
+* `easy_thumbnails`_ >= 1.0-alpha-17
 * `PIL`_ 1.1.7 (probably also works with older versions)
 
 Current Release (0.8.2)
