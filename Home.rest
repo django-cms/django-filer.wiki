@@ -14,7 +14,7 @@ Dependencies
 
 * `Django`_ 1.2 or greater
 * `easy_thumbnails`_ >= 1.0-alpha-17
-* `PIL`_ 1.1.7 (probably also works with older versions)
+* `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 Current Release (0.8.2)
 =======================
@@ -26,7 +26,7 @@ Dependencies
 
 * `Django`_ 1.2 or greater
 * `easy_thumbnails`_ >= 1.0-alpha-13 **< 1.0-alpha-17**
-* `PIL`_ 1.1.7 (probably also works with older versions)
+* `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 .. IMPORTANT::
    `0.8` and higher depends on `easy_thumbnails`
@@ -41,7 +41,7 @@ Dependencies
 
 * `Django`_ 1.2 or greater (sclaughl has a `compatibility branch for django 1.1.1 <http://github.com/sclaughl/django-filer/tree/django-1.1.1>`__ )
 * `sorl.thumbnail`_
-* `PIL`_  1.1.7 (probably also works with older versions)
+* `PIL`_  1.1.7 (with JPEG and ZLIB support)
 
 .. note:: bugfixes only
    
