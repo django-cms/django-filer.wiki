@@ -14,6 +14,7 @@ Dependencies
 
 * `Django`_ 1.2 or greater
 * `easy_thumbnails`_ >= 1.0-alpha-17
+* `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 Current Release (0.8.2)
