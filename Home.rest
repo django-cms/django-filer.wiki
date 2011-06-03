@@ -13,6 +13,7 @@ Dependencies
 ------------
 
 * `Django`_ 1.2 or greater
+* django-mptt >= 0.2.1
 * `easy_thumbnails`_ >= 1.0-alpha-17
 * `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
