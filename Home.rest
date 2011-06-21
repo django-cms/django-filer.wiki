@@ -21,6 +21,8 @@ Dependencies
 Current Release (0.8.2)
 =======================
 
+Release Date: 2010-12-16
+
 `Documentation <http://readthedocs.org/docs/django-filer/en/0.8.2/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.2>`__
 
 Dependencies
