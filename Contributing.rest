@@ -6,6 +6,22 @@ Claiming Issues
 
 Since github issues does not support assigning an issue to a non collaborator (yet), please just add a comment on the issue to claim it.
 
+Code Guidelines
+---------------
+
+The code should be [[pep8|http://www.python.org/dev/peps/pep-0008/]] compliant. With the exception that the line width is not limited to 80, but to 120 characters.
+
+The [[pep8 command|http://pypi.python.org/pypi/pep8]] can be very helpful::
+
+    $ pep8 --ignore=E501 -r --exclude=migrations,tests filer
+
+This runs the checks without the test for line widths under 80 and ignores source files in the `migrations` and `tests` folders. This command should not output anything. If it does, it's probably your fault ;-)
+
+Another useful tool is [[reindent|http://pypi.python.org/pypi/Reindent]]. It fixes whitespace and indentation stuff::
+
+    $ reindent -n filer/models/filemodels.py
+
+
 Workflow
 --------
 
