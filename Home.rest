@@ -2,6 +2,12 @@
 django-filer
 ============
 
+Getting help
+============
+
+* google group: http://groups.google.com/group/django-filer
+* IRC: #django-filer on freenode.net
+
 Development Version
 ===================
 
@@ -18,12 +24,12 @@ Dependencies
 * `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
-Current Release (0.8.2)
+Current Release (0.8.3)
 =======================
 
-Release Date: 2010-12-16
+Release Date: 2011-08-27
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.2/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.2>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.3/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.3>`__
 
 Dependencies
 ------------
