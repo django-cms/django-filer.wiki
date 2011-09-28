@@ -24,22 +24,25 @@ Dependencies
 * `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
-Current Release (0.8.3)
+Current Release (0.8.5)
 =======================
 
 Release Date: 2011-08-27
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.3/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.3>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.3/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.5>`__
 
 Dependencies
 ------------
 
 * `Django`_ 1.2 or greater
-* `easy_thumbnails`_ >= 1.0-alpha-13 **< 1.0-alpha-17**
+* `easy_thumbnails`_ >= 1.0-alpha-13
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 .. IMPORTANT::
    `0.8` and higher depends on `easy_thumbnails`
+
+.. IMPORTANT::
+   django-filer `<=0.8.4` does **not** work with easy_thumbnails `>= 1.0-alpha-17` 
 
 Legacy Release (0.7.1)
 ======================
