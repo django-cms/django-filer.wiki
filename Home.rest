@@ -24,10 +24,10 @@ Dependencies
 * `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
-Current Release (0.8.5)
+Current Release (0.8.6)
 =======================
 
-Release Date: 2011-09-28
+Release Date: 2012-03-13
 
 `Documentation <http://readthedocs.org/docs/django-filer/en/0.8.3/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.5>`__
 
