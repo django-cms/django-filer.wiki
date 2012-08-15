@@ -29,7 +29,7 @@ Current Release (0.8.6)
 
 Release Date: 2012-03-13
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.3/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.5>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.6/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.6>`__
 
 Dependencies
 ------------
