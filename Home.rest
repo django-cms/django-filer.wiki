@@ -11,7 +11,7 @@ Getting help
 Development Version
 ===================
 
-`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=1&state=open>`__
+`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=2&state=open>`__
 
 
 
@@ -24,10 +24,10 @@ Dependencies
 * `django-polymorphic`_ >= 0.2
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
-Current Release (0.8.6)
+Current Release (0.8.7)
 =======================
 
-Release Date: 2012-03-13
+Release Date: 2012-07-26
 
 `Documentation <http://readthedocs.org/docs/django-filer/en/0.8.6/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.6>`__
 
