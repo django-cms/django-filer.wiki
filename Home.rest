@@ -64,6 +64,7 @@ Dependencies
 Other Information
 =================
 
+* [[Release Checklist]]
 * [[Todo]]
 * [[Contributing]]
 * [[Future Plans]]
