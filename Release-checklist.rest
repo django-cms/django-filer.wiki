@@ -14,7 +14,9 @@ What needs to be done for real releases:
 
      #. create git version tag and push it
 
-     #. add link to unstable releases index: http://stefanfoulis.github.com/django-filer/unstable_releases/ (gh-pages branch in repo) as https://github.com/stefanfoulis/django-filer/tarball/<VERSION-TAG>#egg=django-filer-<VERSION-TAG>
+     #. add link to unstable releases index:
+        http://stefanfoulis.github.com/django-filer/unstable_releases/
+        (gh-pages branch in repo) as https://github.com/stefanfoulis/django-filer/tarball/<VERSION-TAG>#egg=django-filer-<VERSION-TAG>
 
    * real releases
 
@@ -22,5 +24,6 @@ What needs to be done for real releases:
 
      #. ``python setup.py sdist upload``
 
-     #. .....
+     #. TODO: MORE
+
      
