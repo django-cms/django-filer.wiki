@@ -25,6 +25,8 @@ What needs to be done for releases:
 
      #. run ``git flow release start <VERSION-TAG>``
 
+     #. remove the "develop version" warning in the docs
+
      #. check release notes
 
      #. check docs on readthedocs, update default docs version tag
@@ -32,6 +34,8 @@ What needs to be done for releases:
      #. ``python setup.py sdist upload``
 
      #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin master``, ``git push origin develop``, ``git push --tags``
+
+     #. add the "develop version" warning in the docs again
 
      #. TODO: MORE?
 
