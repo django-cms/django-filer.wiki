@@ -3,8 +3,9 @@ What needs to be done for real releases:
 1. update transifex files
    in the project root(``django-filer``: ``tx pull -a``
 
-#. compile locale files
+#. compile and commit locale files
    in ``/filer/``: ``django-admin.py compilemessages``
+   ``git commit``
 
 #. run tests. check on travis if tests pass for the whole matrix.
 
