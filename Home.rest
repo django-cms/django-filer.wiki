@@ -34,7 +34,7 @@ Release Date: 2012-07-26
 Dependencies
 ------------
 
-* `Django`_ 1.2 or greater
+* `Django`_ 1.2 or 1.3 (filer 0.8.x is not -and wont be- compatible with django 1.4. (see https://github.com/stefanfoulis/django-filer/pull/175))
 * `easy_thumbnails`_ >= 1.0-alpha-13
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
