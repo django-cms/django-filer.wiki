@@ -1,1 +1,0 @@
-This is an incomplete list of notes about upgrading a project from 0.8.x to 0.9.x.
