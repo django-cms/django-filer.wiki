@@ -40,9 +40,11 @@ What needs to be done for releases:
 
      #. ``python setup.py sdist upload``
 
-     #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin master``, ``git push origin develop``, ``git push --tags``
+     #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin``, ``git push --tags``
 
      #. add the "develop version" warning in the docs again
+
+     #. version bump in ``filer/__init__.py`` to a dev version (e.g ``0.9.1a1.dev1``)
 
      #. TODO: MORE?
 
