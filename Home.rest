@@ -26,6 +26,8 @@ Dependencies
 Current Release (0.9)
 =====================
 
+Release Date: 2012-09-05
+
 `Documentation <http://django-filer.readthedocs.org/en/0.9/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=2&state=open>`__
 
 
