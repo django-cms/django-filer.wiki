@@ -7,10 +7,11 @@ Getting help
 
 * google group: http://groups.google.com/group/django-filer
 * IRC: #django-filer on freenode.net
+
 Development Version
 ===================
 
-`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=2&state=open>`__
+`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=7&state=open>`__
 
 
 Dependencies
@@ -23,13 +24,12 @@ Dependencies
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 
-Current Release (0.9)
+Current Release (0.9.1)
 =====================
 
-Release Date: 2012-09-05
+Release Date: 2012-10-12
 
-`Documentation <http://django-filer.readthedocs.org/en/0.9/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=2&state=open>`__
-
+`Documentation <http://django-filer.readthedocs.org/en/0.9.1/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/commit/0.9.1>`__ 
 
 Dependencies
 ------------
