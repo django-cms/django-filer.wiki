@@ -38,8 +38,6 @@ What needs to be done for releases:
 
      #. check release notes
 
-     #. check docs on readthedocs, update default docs version tag
-
      #. ``python setup.py sdist upload``
 
      #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin``, ``git push --tags``
@@ -49,6 +47,8 @@ What needs to be done for releases:
      #. add the "develop version" warning in the docs again [happens automatically based on version number]
 
      #. prepare ``next`` entry in HISTORY file
+
+     #. add version tag in readthedocs, update default docs version tag, check develop warning
 
      #. TODO: MORE?
 
