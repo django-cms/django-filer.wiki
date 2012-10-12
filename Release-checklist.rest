@@ -28,11 +28,11 @@ What needs to be done for releases:
 
    * real releases
 
-     1. version bump in ``filer/__init__.py``
-
      #. make sure master and develop branches are locally up-to-date
 
      #. run ``git flow release start <VERSION-TAG>``
+
+     #. version bump in ``filer/__init__.py``
 
      #. remove the "develop version" warning in the docs [happens automatically based on version number]
 
@@ -44,9 +44,9 @@ What needs to be done for releases:
 
      #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin``, ``git push --tags``
 
-     #. add the "develop version" warning in the docs again [happens automatically based on version number]
-
      #. version bump in ``filer/__init__.py`` to a dev version (e.g ``0.9.1a1.dev1``)
+
+     #. add the "develop version" warning in the docs again [happens automatically based on version number]
 
      #. prepare ``next`` entry in HISTORY file
 
