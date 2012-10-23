@@ -80,6 +80,7 @@ Dependencies
 Other Information
 =================
 
+* [[Apps that use django-filer]]
 * [[Release Checklist]]
 * [[Todo]]
 * [[Contributing]]
