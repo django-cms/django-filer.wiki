@@ -1,0 +1,7 @@
+
+
+http://pypi.python.org/pypi/cmsplugin-filery
+
+https://github.com/fivethreeo/cmsplugin-filer-gallery
+
+https://bitbucket.org/shagi/cmsplugin_filer_audio
