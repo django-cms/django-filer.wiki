@@ -86,6 +86,7 @@ Other Information
 * [[Contributing]]
 * [[Future Plans]]
 * [[interesting 3rd party apps and snippets]]
+* [[migrating from django-image-filer]]
 
 
 .. _Django: http://djangoproject.com
