@@ -1,0 +1,1 @@
+* dump files to filesystem so they can be re-imported in django-filer: https://gist.github.com/4091188
