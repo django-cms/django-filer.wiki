@@ -45,7 +45,7 @@ Legacy Release (0.8.7)
 
 Release Date: 2012-07-26
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.6/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.6>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.7/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.7>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.8.7>`__
 
 Dependencies
 ------------
