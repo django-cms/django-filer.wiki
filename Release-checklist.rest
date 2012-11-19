@@ -50,6 +50,8 @@ What needs to be done for releases:
 
      #. add version tag in readthedocs, update default docs version tag, check develop warning
 
+     #. update wiki
+     
      #. TODO: MORE?
 
      
