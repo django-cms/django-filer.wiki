@@ -42,6 +42,8 @@ What needs to be done for releases:
 
      #. ``python setup.py sdist upload``
 
+     #. commit version bump/history (``git commit -m "version bump to 0.9"``)
+
      #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin``, ``git push --tags``
 
      #. version bump in ``filer/__init__.py`` to a dev version (e.g ``0.9.1a1.dev1``)
