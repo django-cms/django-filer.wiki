@@ -38,6 +38,8 @@ What needs to be done for releases:
 
      #. check release notes
 
+     #. check file permissions (files 644, directories 755) (important for people installing the package with sudo)
+
      #. ``python setup.py sdist upload``
 
      #. run ``git flow release finish <VERSION-TAG>`` and ``git push origin``, ``git push --tags``
