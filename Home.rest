@@ -2,8 +2,6 @@
 django-filer
 ============
 
-[![Gitter chat](https://badges.gitter.im/stefanfoulis/django-filer.png)](https://gitter.im/stefanfoulis/django-filer)
-
 Getting help
 ============
 
