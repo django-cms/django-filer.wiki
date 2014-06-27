@@ -34,7 +34,7 @@ Release Date: 2014-06-27
 Dependencies
 ------------
 
-* `Django`_ >= 1.3 (with ``django.contrib.staticfiles``)
+* `Django`_ >= 1.4 (with ``django.contrib.staticfiles``)
 * django-mptt >= 0.2.1
 * `easy_thumbnails`_ >= 1.0-alpha-17
 * `django-polymorphic`_ >= 0.2
