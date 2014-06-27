@@ -24,12 +24,12 @@ Dependencies
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
 
-Current Release (0.9.4)
+Current Release (0.9.6)
 =======================
 
-Release Date: 2013-04-09
+Release Date: 2014-06-27
 
-`Documentation <http://django-filer.readthedocs.org/en/0.9.4/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/commit/0.9.4>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.9.4>`__
+`Documentation <http://django-filer.readthedocs.org/en/0.9.6/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/commit/0.9.6>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.9.6>`__
 
 Dependencies
 ------------
