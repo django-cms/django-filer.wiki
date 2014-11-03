@@ -11,7 +11,7 @@ What needs to be done for releases:
    in ``filer/``::
 
       django-admin.py compilemessages
-      git add locales
+      git add locale/
       git commit -m "Translation updates pulled from transifex"
 
 #. run tests. check on travis if tests pass for the whole matrix.
