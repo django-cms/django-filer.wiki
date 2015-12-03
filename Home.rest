@@ -11,7 +11,7 @@ Getting help
 Development Version
 ===================
 
-`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer>`__ | `Open Issues for next release <https://github.com/stefanfoulis/django-filer/issues?milestone=7&state=open>`__
+`Documentation <http://django-filer.readthedocs.org/en/latest/>`__ | `Sourcecode <https://github.com/divio/django-filer>`__ | `Open Issues for next release <https://github.com/divio/django-filer/issues?milestone=7&state=open>`__
 
 
 Dependencies
@@ -29,7 +29,7 @@ Current Release (0.9.6)
 
 Release Date: 2014-06-27
 
-`Documentation <http://django-filer.readthedocs.org/en/0.9.6/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/commit/0.9.6>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.9.6>`__
+`Documentation <http://django-filer.readthedocs.org/en/0.9.6/>`__ | `Sourcecode <https://github.com/divio/django-filer/commit/0.9.6>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.9.6>`__
 
 Dependencies
 ------------
@@ -45,12 +45,12 @@ Legacy Release (0.8.7)
 
 Release Date: 2012-07-26
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.7/>`__ | `Sourcecode <https://github.com/stefanfoulis/django-filer/tree/0.8.7>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.8.7>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.8.7/>`__ | `Sourcecode <https://github.com/divio/django-filer/tree/0.8.7>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.8.7>`__
 
 Dependencies
 ------------
 
-* `Django`_ 1.2 or 1.3 (filer 0.8.x is not -and wont be- compatible with django 1.4. (see https://github.com/stefanfoulis/django-filer/pull/175))
+* `Django`_ 1.2 or 1.3 (filer 0.8.x is not -and wont be- compatible with django 1.4. (see https://github.com/divio/django-filer/pull/175))
 * `easy_thumbnails`_ >= 1.0-alpha-13
 * `PIL`_ 1.1.7 (with JPEG and ZLIB support)
 
@@ -63,7 +63,7 @@ Dependencies
 Legacy Release (0.7.1)
 ======================
 
-`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ | `Sourcecode <http://github.com/stefanfoulis/django-filer/tree/support/0.7.x>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.7.1>`__
+`Documentation <http://readthedocs.org/docs/django-filer/en/0.7.1/>`__ | `Sourcecode <http://github.com/divio/django-filer/tree/support/0.7.x>`__  | `Package <http://pypi.python.org/pypi/django-filer/0.7.1>`__
 
 Dependencies
 ------------
