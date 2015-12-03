@@ -29,14 +29,14 @@ Fork -> Code -> Pull request
 
 django-filer uses the [[excellent branching model|http://nvie.com/posts/a-successful-git-branching-model/]] from [[nvie|http://nvie.com]]. It is highly recommended to use the [[git flow|http://github.com/nvie/gitflow]] extension that makes working with this branching model very easy.
 
-* fork [[django-filer|http://github.com/stefanfoulis/django-filer]] on github
+* fork [[django-filer|http://github.com/divio/django-filer]] on github
 * clone your fork ``git clone git@github.com:username/django-filer.git``
 * ``cd django-filer``
 * initialize git flow: ``git flow init`` (choose all the defaults)
 * ``git flow feature start my_feature_name`` creates a new branch called ``feature/my_feature_name`` based on ``develop``
 * ...code... ...code... ..commit.. ..commit..
 * ``git flow feature publish`` creates a new branch remotely and pushes your changes
-* navigate to the feature branch on github and create a pull request to the ``develop`` branch on ``stefanfoulis/django-filer``
+* navigate to the feature branch on github and create a pull request to the ``develop`` branch on ``divio/django-filer``
 * after reviewing the changes may be merged into ``develop`` and then eventually into ``master`` for the release.
 
 If the feature branch is long running, it is good practice to merge in the current state of the ``develop`` branch into the feature branch sometimes. This keeps the feature branch up to date and reduces the likeliness of merge conflicts once it is merged back into develop.
