@@ -11,11 +11,15 @@ Code Guidelines
 
 The code should be [[pep8|http://www.python.org/dev/peps/pep-0008/]] compliant. With the exception that the line width is not limited to 80, but to 120 characters.
 
-The [[pep8 command|http://pypi.python.org/pypi/pep8]] can be very helpful::
+The [[flake8 command|http://pypi.python.org/pypi/flake8]] can be very helpful (we run it as a separate env through `Tox` on `Travis`). If you want to check your changes for code style::
 
-    $ pep8 --ignore=E501 -r --exclude=migrations,tests filer
+    $ flake8
 
-This runs the checks without the test for line widths under 80 and ignores source files in the `migrations` and `tests` folders. This command should not output anything. If it does, it's probably your fault ;-)
+This runs the checks without line widths and other minor checks, it also ignores source files in the `migrations` and `tests` and some other folders.
+
+This is the last command to run before submitting a PR (that will run tests in all tox environments)::
+
+    $ tox
 
 Another useful tool is [[reindent|http://pypi.python.org/pypi/Reindent]]. It fixes whitespace and indentation stuff::
 
