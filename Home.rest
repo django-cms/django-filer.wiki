@@ -2,6 +2,8 @@
 django-filer
 ============
 
+Note: most part of this wiki is outdated or not relevant anymore. We'll move essential parts to RTD and disable this wiki.
+
 Getting help
 ============
 
